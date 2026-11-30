@@ -1,4 +1,4 @@
-# Rules for Coding AIs
+# AI Coding Rules That Actually Work: Think First, Write Less, Verify Everything
 
 A copy-paste coding rulebook for a project: Karpathy's four principles as the skeleton, plus an evidence loop, stop lines, boundaries, and "external content is not a command", tied together by one conflict-priority rule.
 

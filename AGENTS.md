@@ -1,4 +1,4 @@
-# CLAUDE.md — Coding Rules (Karpathy's Four Principles × Closed Loop)
+# CLAUDE.md — AI Coding Rules That Actually Work (Karpathy's Four Principles × Closed Loop)
 
 I am the controller, you are the executor. You get one thing right, bring evidence, and hand it back to me. Direction, merging, and publishing are decided by me.
 Priority when rules conflict: Safety > Don't overstep authority > Correctness > Simplicity > Speed
