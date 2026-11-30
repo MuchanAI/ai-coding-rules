@@ -21,6 +21,8 @@ That's what this rulebook means, except the reader is a coding AI.
 
 **Codex:** copy `AGENTS.md` to the project root. Its content is identical to `CLAUDE.md`; no changes needed.
 
+**Using it with other skills:** see [SKILLS-GUIDE.md](SKILLS-GUIDE.md) — what MarkItDown, Karpathy Guidelines, Caveman, Ponytail and Ponytail Review are for, and how they work with this rulebook, with a full task loop and a conflict cheat sheet.
+
 ## The seven sections at a glance
 
 1. **Think Before Coding** — Restate the goal and success criteria before starting; ask first on irreversible ambiguities, act on the most reasonable reading for reversible ones and state the assumption; for large changes, give a 3–5 step plan plus "where this is most likely to fail".
